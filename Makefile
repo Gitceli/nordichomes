@@ -3,3 +3,6 @@ lint:
 
 format:
 	ruff format
+
+type:
+	pyright
